@@ -1,57 +1,113 @@
-# 💫 About Me:
+<div align="center">
 
-Iam computer engineering student <br>
-Iam study in government polytechnic Gandhinagar <br>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · ansh385</sub></p>
+<h1>Ansh Gajjar</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Building at Webd</sub></p>
+<p><a href="https://github.com/ansh385">GitHub</a> &nbsp;·&nbsp; <a href="https://ansh385.github.io/ansh_gajjar_portfoli/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/144908723?u=2b07e3877146f68d4f77dc537ea8545eff17c0e3&amp;v=4" width="180" alt="Ansh Gajjar GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-## 🌐 Socials:
+<h2>What teams can evaluate quickly</h2>
 
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook\&logoColor=white)](https://facebook.com/AnshGajjar)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram\&logoColor=white)](https://instagram.com/ansh_gajjar2627)
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail\&logoColor=white)](mailto:anshgajjar2627@gmail.com)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · HTML · JavaScript · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>29 repositories · 25 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>293 contributions · 36 active days</p></td>
+</tr>
+</table>
 
-# 💻 Tech Stack:
+<h2>Proof at a glance</h2>
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge\&logo=c\&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge\&logo=css3\&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge\&logo=javascript\&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge\&logo=html5\&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge\&logo=php\&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge\&logo=python\&logoColor=ffdd54)
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge\&logo=react\&logoColor=%2361DAFB)
-![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge\&logo=supabase\&logoColor=white)
-
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge\&logo=netlify\&logoColor=%2300C7B7)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge\&logo=vercel\&logoColor=white)
-
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge\&logo=bootstrap\&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge\&logo=adobe%20illustrator\&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge\&logo=adobe%20photoshop\&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge\&logo=Canva\&logoColor=white)
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge\&logo=blender\&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge\&logo=github\&logoColor=white)
-![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge\&logo=testing-library\&logoColor=white)
-![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge\&logo=epicgames\&logoColor=white)
-
-
-## 📫 Contact
-
-<p align="left">
-
-<a href="mailto:anshgajjar2627@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
-
-<a href="https://wa.me/919106432474">
-<img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white">
-</a>
-
-</p>
-
-
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>29</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>25</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>293</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ansh385"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ansh385&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F144908723%3Fu%3D2b07e3877146f68d4f77dc537ea8545eff17c0e3%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ansh385&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F144908723%3Fu%3D2b07e3877146f68d4f77dc537ea8545eff17c0e3%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Ansh Gajjar GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ansh385&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F144908723%3Fu%3D2b07e3877146f68d4f77dc537ea8545eff17c0e3%26v%3D4&repos=ansh385%2Fwifi-human-radar%2Cansh385%2FFocusFlow-%2Cansh385%2Fghosttrace%2Cansh385%2Fcatalog-website&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=ansh385&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F144908723%3Fu%3D2b07e3877146f68d4f77dc537ea8545eff17c0e3%26v%3D4&repos=ansh385%2Fwifi-human-radar%2Cansh385%2FFocusFlow-%2Cansh385%2Fghosttrace%2Cansh385%2Fcatalog-website&v=recruiter-projects-1&mode=dark" width="100%" alt="Ansh Gajjar selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/ansh385/wifi-human-radar">wifi-human-radar</a></h3>
+<p>A selected public project.</p>
+<p><sub>Shell · ⭐ 3 · 🍴 0</sub></p>
+<p><a href="https://github.com/ansh385/wifi-human-radar">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/ansh385/FocusFlow-">FocusFlow-</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 2</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/ansh385/ghosttrace">ghosttrace</a></h3><p>A lightweight local-first CLI project scanner for detecting potential secrets, duplicate files, large files, dependency signals, and project health is</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/ansh385/catalog-website">catalog-website</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 1</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ansh385&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F144908723%3Fu%3D2b07e3877146f68d4f77dc537ea8545eff17c0e3%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=ansh385&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F144908723%3Fu%3D2b07e3877146f68d4f77dc537ea8545eff17c0e3%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Ansh Gajjar technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>30% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>28% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>21% of public code</sub></td>
+<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>19% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>1% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ansh385&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F144908723%3Fu%3D2b07e3877146f68d4f77dc537ea8545eff17c0e3%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ansh385&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F144908723%3Fu%3D2b07e3877146f68d4f77dc537ea8545eff17c0e3%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Ansh Gajjar contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/ansh385">GitHub</a><br /><a href="https://ansh385.github.io/ansh_gajjar_portfoli/">Website</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Ansh Gajjar · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ansh385">GitSkins</a></sub></p>
